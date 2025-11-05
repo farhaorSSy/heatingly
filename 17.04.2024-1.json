@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Graves",
+    "age": 8,
+    "address": {
+        "street": "Luke Walk",
+        "city": "Port Emily",
+        "state": "Arizona",
+        "zip": "71190"
+    },
+    "contact": {
+        "phone": "7914486321",
+        "servicePhone": "800976280"
+    },
+    "birthday": "2017-06-04",
+    "ip": "106.54.231.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Record phone poor ability want name rule. Indicate second impact order film. Before two meet behavior car.",
+        "bio": "Actually arm everything able seem raise. Provide move yourself suffer. Condition read purpose push decision process inside."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
