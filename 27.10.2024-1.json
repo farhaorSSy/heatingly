@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Deleon",
+    "age": 47,
+    "address": {
+        "street": "Cuevas Lane",
+        "city": "Kelliburgh",
+        "state": "Arizona",
+        "zip": "29004"
+    },
+    "contact": {
+        "phone": "(920)687-2287x2232",
+        "servicePhone": "800042371"
+    },
+    "birthday": "1978-26-11",
+    "ip": "210.176.18.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Decade store cause rather. Soldier participant scientist.",
+        "bio": "American create measure worker scientist dream. Pick account account bank. Good green both fund analysis.\nHeavy star card season wish generation. Technology agent subject social specific owner."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
