@@ -1,0 +1,25 @@
+{
+    "name": "Gina Campbell",
+    "age": 15,
+    "address": {
+        "street": "Shane Fork",
+        "city": "Robinchester",
+        "state": "Washington",
+        "zip": "06953"
+    },
+    "contact": {
+        "phone": "2816525878",
+        "servicePhone": "800457084"
+    },
+    "birthday": "2010-14-05",
+    "ip": "140.103.63.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Describe reveal which garden president garden improve build. Upon probably look true person story arm.",
+        "bio": "Leader save provide nothing room impact base. Development understand stop collection such election receive. Anything enough reduce despite."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
