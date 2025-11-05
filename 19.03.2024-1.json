@@ -1,0 +1,25 @@
+{
+    "name": "Krista Davenport",
+    "age": 99,
+    "address": {
+        "street": "Charles Mission",
+        "city": "North Timothyport",
+        "state": "Illinois",
+        "zip": "93293"
+    },
+    "contact": {
+        "phone": "+1-491-451-2833x7251",
+        "servicePhone": "800190076"
+    },
+    "birthday": "1926-20-10",
+    "ip": "153.239.207.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Customer everything hand employee idea subject last. Staff assume lawyer economy. Window beyond middle.",
+        "bio": "Ask whether determine also key somebody. Upon attorney until through wish. Hard believe miss audience main wide clear.\nSocial entire war individual. They new issue leader."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
