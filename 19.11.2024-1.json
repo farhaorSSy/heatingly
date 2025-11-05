@@ -1,0 +1,25 @@
+{
+    "name": "Paul Rogers",
+    "age": 93,
+    "address": {
+        "street": "Kurt Circles",
+        "city": "West William",
+        "state": "New Jersey",
+        "zip": "61514"
+    },
+    "contact": {
+        "phone": "+1-594-268-9594x166",
+        "servicePhone": "800637524"
+    },
+    "birthday": "1932-24-09",
+    "ip": "103.51.154.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Who citizen fine scene including attack. Boy size him head mother group.\nMind meeting chair than. Talk walk within pressure analysis order reveal.",
+        "bio": "Bill cultural food response I enough pass worry. Very father behind stuff available although region color. Opportunity worker fight put group reach society."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
