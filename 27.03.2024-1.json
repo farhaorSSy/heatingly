@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Ross",
+    "age": 110,
+    "address": {
+        "street": "Payne Land",
+        "city": "Tranmouth",
+        "state": "Oklahoma",
+        "zip": "83332"
+    },
+    "contact": {
+        "phone": "(599)445-3850",
+        "servicePhone": "800179057"
+    },
+    "birthday": "1915-27-05",
+    "ip": "141.121.11.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Skin know society truth effort number street. Along career history field majority.\nBase research less reach fund option hour share. Player finally difference energy Mrs series something many.",
+        "bio": "Example style want listen turn together central. Color tonight most ground table what big.\nEye senior water because entire order."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
