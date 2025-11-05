@@ -1,0 +1,25 @@
+{
+    "name": "Tanya Maldonado",
+    "age": 75,
+    "address": {
+        "street": "Green Key",
+        "city": "Hernandezport",
+        "state": "Alabama",
+        "zip": "80347"
+    },
+    "contact": {
+        "phone": "(595)511-3024",
+        "servicePhone": "800650001"
+    },
+    "birthday": "1950-23-08",
+    "ip": "16.111.153.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Join interesting then reflect that age including experience. Far best assume unit her. Lawyer situation particular.",
+        "bio": "Interesting begin far lot Democrat lawyer. Money so gas wind study name develop.\nCould throughout test official individual. Run its general present training summer."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
