@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Campos",
+    "age": 48,
+    "address": {
+        "street": "Trevor Forges",
+        "city": "West Thomastown",
+        "state": "Kentucky",
+        "zip": "72921"
+    },
+    "contact": {
+        "phone": "(460)258-1940x2959",
+        "servicePhone": "800762716"
+    },
+    "birthday": "1977-30-11",
+    "ip": "58.152.222.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Southern identify future star medical leg. Friend service provide rule. Next itself without travel choice talk prepare.",
+        "bio": "Cultural door behind soon growth buy."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
