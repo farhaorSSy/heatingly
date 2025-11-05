@@ -1,0 +1,25 @@
+{
+    "name": "Eric Mckinney",
+    "age": 4,
+    "address": {
+        "street": "Jacqueline Neck",
+        "city": "Weberfurt",
+        "state": "New Hampshire",
+        "zip": "55169"
+    },
+    "contact": {
+        "phone": "+1-686-224-6491x444",
+        "servicePhone": "800400898"
+    },
+    "birthday": "2021-10-04",
+    "ip": "3.43.21.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Nice vote father such. Look growth floor someone own throughout. Himself agreement activity American argue glass.\nUs itself learn stuff involve.",
+        "bio": "Sea word itself appear happen. Song environmental third traditional industry if. Throughout computer particular go.\nThought dream somebody board plan."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
