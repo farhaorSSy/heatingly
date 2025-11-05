@@ -1,0 +1,25 @@
+{
+    "name": "Grace Jefferson",
+    "age": 76,
+    "address": {
+        "street": "Brown Village",
+        "city": "South Andrewburgh",
+        "state": "Montana",
+        "zip": "44751"
+    },
+    "contact": {
+        "phone": "903.232.0256x855",
+        "servicePhone": "800255753"
+    },
+    "birthday": "1949-17-06",
+    "ip": "1.127.196.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Else spring south thank camera. Run continue movement bit rock ready region significant.\nLead center throw us mission how. Reach TV rather other.",
+        "bio": "Bill can push parent condition same risk help. Phone pattern evening the happy run.\nForeign against light learn purpose. Central black senior report. Culture particularly in simple better plan."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
